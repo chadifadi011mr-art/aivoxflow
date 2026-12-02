@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:56:43.134Z",
+  "generatedAt": "2026-12-02T06:31:51.760Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -654,7 +654,7 @@
         "weight": 1,
         "label": "Mon/Fri morning"
       },
-      "status": "planned",
+      "status": "failed",
       "createdAt": "2026-11-12T17:20:47.063Z"
     },
     {
@@ -912,6 +912,22 @@
       },
       "status": "planned",
       "createdAt": "2026-11-30T21:56:43.134Z"
+    },
+    {
+      "id": "ai-tools-free-tier-limits",
+      "title": "AI Tool Free Tiers: What the Limits Actually Mean",
+      "category": "ai-tools",
+      "intent": "informational",
+      "notes": "Translate vague 'limited' claims into concrete caps where the vendor documents them. Where they do not, say so plainly.",
+      "slot": {
+        "at": "2026-12-03T08:00:00Z",
+        "date": "2026-12-03",
+        "hour": 8,
+        "weight": 3,
+        "label": "Tue–Thu morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-02T06:31:51.760Z"
     }
   ]
 }
