@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:31:51.760Z",
+  "generatedAt": "2026-12-03T10:58:02.768Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -670,7 +670,7 @@
         "weight": 1,
         "label": "Mon/Fri morning"
       },
-      "status": "planned",
+      "status": "failed",
       "createdAt": "2026-11-13T16:56:14.457Z"
     },
     {
@@ -928,6 +928,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-02T06:31:51.760Z"
+    },
+    {
+      "id": "ai-tools-when-not-worth-it",
+      "title": "When an AI Tool Is Not Worth the Subscription",
+      "category": "ai-tools",
+      "intent": "commercial-investigation",
+      "notes": "Decision rules for cancelling: usage below a threshold, work that needs auditability, tasks where the free tier suffices.",
+      "slot": {
+        "at": "2026-12-04T09:00:00Z",
+        "date": "2026-12-04",
+        "hour": 9,
+        "weight": 1,
+        "label": "Mon/Fri morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-03T10:58:02.768Z"
     }
   ]
 }
