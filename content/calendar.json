@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:58:02.768Z",
+  "generatedAt": "2026-12-04T17:42:40.341Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -686,7 +686,7 @@
         "weight": 1,
         "label": "Mon/Fri morning"
       },
-      "status": "planned",
+      "status": "failed",
       "createdAt": "2026-11-14T15:32:16.019Z"
     },
     {
@@ -944,6 +944,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-03T10:58:02.768Z"
+    },
+    {
+      "id": "tutorial-fact-check-ai",
+      "title": "A Repeatable Way to Fact-Check AI Output",
+      "category": "tutorials",
+      "intent": "informational",
+      "notes": "Claim extraction, primary-source matching, time-sensitivity checks, and how to record what could not be verified.",
+      "slot": {
+        "at": "2026-12-07T09:00:00Z",
+        "date": "2026-12-07",
+        "hour": 9,
+        "weight": 1,
+        "label": "Mon/Fri morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-04T17:42:40.341Z"
     }
   ]
 }
