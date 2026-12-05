@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:42:40.341Z",
+  "generatedAt": "2026-12-05T17:44:04.541Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -702,7 +702,7 @@
         "weight": 1,
         "label": "Mon/Fri morning"
       },
-      "status": "planned",
+      "status": "failed",
       "createdAt": "2026-11-15T16:03:38.551Z"
     },
     {
@@ -960,6 +960,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-04T17:42:40.341Z"
+    },
+    {
+      "id": "software-web-vet-new-saas",
+      "title": "What to Check Before Trusting a New SaaS Tool",
+      "category": "software-web",
+      "intent": "commercial-investigation",
+      "notes": "Export options, uptime history, security page, company age, pricing change history. Cite what the vendor publishes.",
+      "slot": {
+        "at": "2026-12-07T09:00:00Z",
+        "date": "2026-12-07",
+        "hour": 9,
+        "weight": 1,
+        "label": "Mon/Fri morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-05T17:44:04.541Z"
     }
   ]
 }
