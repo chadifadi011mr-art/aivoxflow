@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:44:04.541Z",
+  "generatedAt": "2026-12-06T17:38:49.113Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -718,8 +718,9 @@
         "weight": 3,
         "label": "Tue–Thu morning"
       },
-      "status": "planned",
-      "createdAt": "2026-11-16T19:15:03.118Z"
+      "status": "needs_review",
+      "createdAt": "2026-11-16T19:15:03.118Z",
+      "reason": "Fact-check verdict: needs_human_review. Resolve the claim ledger before continuing."
     },
     {
       "id": "automation-never-automate",
@@ -976,6 +977,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-05T17:44:04.541Z"
+    },
+    {
+      "id": "software-web-vs-desktop",
+      "title": "Web App or Desktop App: The Real Trade-offs",
+      "category": "software-web",
+      "intent": "informational",
+      "notes": "Offline access, data locality, update cadence, integrations, and the failure modes of each. No product endorsements.",
+      "slot": {
+        "at": "2026-12-07T09:00:00Z",
+        "date": "2026-12-07",
+        "hour": 9,
+        "weight": 1,
+        "label": "Mon/Fri morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-06T17:38:49.113Z"
     }
   ]
 }
