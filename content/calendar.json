@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:38:49.113Z",
+  "generatedAt": "2026-12-07T22:28:14.904Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -735,7 +735,7 @@
         "weight": 3,
         "label": "Tue–Thu morning"
       },
-      "status": "planned",
+      "status": "failed",
       "createdAt": "2026-11-17T18:08:00.889Z"
     },
     {
@@ -993,6 +993,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-06T17:38:49.113Z"
+    },
+    {
+      "id": "tutorial-prompts-that-survive-upgrades",
+      "title": "Writing Prompts That Survive a Model Upgrade",
+      "category": "tutorials",
+      "intent": "informational",
+      "notes": "Why brittle prompts break, what to pin (constraints, format, examples), and how to test a prompt against two models.",
+      "slot": {
+        "at": "2026-12-08T17:00:00Z",
+        "date": "2026-12-08",
+        "hour": 17,
+        "weight": 2,
+        "label": "Tue–Thu afternoon"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-07T22:28:14.904Z"
     }
   ]
 }
