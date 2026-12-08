@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T22:28:14.904Z",
+  "generatedAt": "2026-12-08T21:08:02.400Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -751,8 +751,9 @@
         "weight": 3,
         "label": "Tue–Thu morning"
       },
-      "status": "planned",
-      "createdAt": "2026-11-18T17:46:29.859Z"
+      "status": "needs_review",
+      "createdAt": "2026-11-18T17:46:29.859Z",
+      "reason": "Fact-check verdict: needs_human_review. Resolve the claim ledger before continuing."
     },
     {
       "id": "automation-fail-safely",
@@ -1009,6 +1010,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-07T22:28:14.904Z"
+    },
+    {
+      "id": "automation-never-automate",
+      "title": "Which Tasks Should Never Be Automated",
+      "category": "automation-agents",
+      "intent": "informational",
+      "notes": "Low-frequency, high-consequence, judgement-heavy, or relationship-critical work. Give a decision test, not opinions.",
+      "slot": {
+        "at": "2026-12-09T17:00:00Z",
+        "date": "2026-12-09",
+        "hour": 17,
+        "weight": 2,
+        "label": "Tue–Thu afternoon"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-08T21:08:02.400Z"
     }
   ]
 }
