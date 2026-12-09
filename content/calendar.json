@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:08:02.400Z",
+  "generatedAt": "2026-12-09T23:52:56.430Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -768,7 +768,7 @@
         "weight": 1,
         "label": "Mon/Fri morning"
       },
-      "status": "planned",
+      "status": "failed",
       "createdAt": "2026-11-19T17:57:18.611Z"
     },
     {
@@ -1026,6 +1026,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-08T21:08:02.400Z"
+    },
+    {
+      "id": "tutorial-document-to-brief",
+      "title": "Turn a Messy Document into a Structured Brief",
+      "category": "tutorials",
+      "intent": "informational",
+      "notes": "A repeatable extraction pattern: entities, decisions, open questions, owners. Warn about hallucinated detail.",
+      "slot": {
+        "at": "2026-12-10T17:00:00Z",
+        "date": "2026-12-10",
+        "hour": 17,
+        "weight": 2,
+        "label": "Tue–Thu afternoon"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-09T23:52:56.430Z"
     }
   ]
 }
