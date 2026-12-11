@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T23:52:56.430Z",
+  "generatedAt": "2026-12-11T02:18:48.811Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -784,8 +784,9 @@
         "weight": 1,
         "label": "Mon/Fri morning"
       },
-      "status": "planned",
-      "createdAt": "2026-11-20T17:31:41.729Z"
+      "status": "needs_review",
+      "createdAt": "2026-11-20T17:31:41.729Z",
+      "reason": "Fact-check verdict: needs_human_review. Resolve the claim ledger before continuing."
     },
     {
       "id": "automation-no-code-connect",
@@ -1042,6 +1043,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-09T23:52:56.430Z"
+    },
+    {
+      "id": "automation-fail-safely",
+      "title": "Designing an Automation That Fails Safely",
+      "category": "automation-agents",
+      "intent": "informational",
+      "notes": "Idempotency, retries with backoff, dead-letter handling, alerting, and a kill switch. Include a failure checklist.",
+      "slot": {
+        "at": "2026-12-14T09:00:00Z",
+        "date": "2026-12-14",
+        "hour": 9,
+        "weight": 1,
+        "label": "Mon/Fri morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-11T02:18:48.811Z"
     }
   ]
 }
