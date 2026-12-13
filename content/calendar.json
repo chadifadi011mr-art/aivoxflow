@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:08:18.328Z",
+  "generatedAt": "2026-12-13T00:52:07.004Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -817,8 +817,9 @@
         "weight": 1,
         "label": "Mon/Fri morning"
       },
-      "status": "planned",
-      "createdAt": "2026-11-22T16:52:37.020Z"
+      "status": "needs_review",
+      "createdAt": "2026-11-22T16:52:37.020Z",
+      "reason": "Fact-check verdict: needs_human_review. Resolve the claim ledger before continuing."
     },
     {
       "id": "ai-tools-data-policy",
@@ -1075,6 +1076,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-12T02:08:18.328Z"
+    },
+    {
+      "id": "automation-no-code-connect",
+      "title": "Connecting Two Tools Without Writing Code",
+      "category": "automation-agents",
+      "intent": "informational",
+      "notes": "Trigger/action mapping, field matching, rate limits, and when the no-code path becomes a maintenance trap.",
+      "slot": {
+        "at": "2026-12-14T09:00:00Z",
+        "date": "2026-12-14",
+        "hour": 9,
+        "weight": 1,
+        "label": "Mon/Fri morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-13T00:52:07.004Z"
     }
   ]
 }
