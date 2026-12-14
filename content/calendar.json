@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:52:07.004Z",
+  "generatedAt": "2026-12-14T00:29:54.932Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -834,8 +834,9 @@
         "weight": 3,
         "label": "Tue–Thu morning"
       },
-      "status": "planned",
-      "createdAt": "2026-11-24T19:55:39.195Z"
+      "status": "needs_review",
+      "createdAt": "2026-11-24T19:55:39.195Z",
+      "reason": "Fact-check verdict: needs_human_review. Resolve the claim ledger before continuing."
     },
     {
       "id": "news-read-release-note",
@@ -1092,6 +1093,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-13T00:52:07.004Z"
+    },
+    {
+      "id": "comparison-local-vs-cloud",
+      "title": "Local AI Models vs Cloud AI Models",
+      "category": "comparisons",
+      "intent": "commercial-investigation",
+      "notes": "Cost at volume, privacy, latency, capability gap, and hardware requirements. Be explicit that the gap moves monthly.",
+      "slot": {
+        "at": "2026-12-15T08:00:00Z",
+        "date": "2026-12-15",
+        "hour": 8,
+        "weight": 3,
+        "label": "Tue–Thu morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-14T00:29:54.932Z"
     }
   ]
 }
