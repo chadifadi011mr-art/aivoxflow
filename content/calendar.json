@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:29:54.932Z",
+  "generatedAt": "2026-12-15T06:06:36.458Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -851,7 +851,7 @@
         "weight": 3,
         "label": "Tue–Thu morning"
       },
-      "status": "planned",
+      "status": "failed",
       "createdAt": "2026-11-25T18:57:56.648Z"
     },
     {
@@ -1109,6 +1109,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-14T00:29:54.932Z"
+    },
+    {
+      "id": "ai-tools-data-policy",
+      "title": "Reading an AI Vendor's Data Policy in Ten Minutes",
+      "category": "ai-tools",
+      "intent": "informational",
+      "notes": "Retention, training opt-out, subprocessors, deletion on cancel. Quote the policy text; do not paraphrase legal terms loosely.",
+      "slot": {
+        "at": "2026-12-16T08:00:00Z",
+        "date": "2026-12-16",
+        "hour": 8,
+        "weight": 3,
+        "label": "Tue–Thu morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-15T06:06:36.458Z"
     }
   ]
 }
