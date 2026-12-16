@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:06:36.458Z",
+  "generatedAt": "2026-12-16T04:05:58.104Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -867,8 +867,9 @@
         "weight": 1,
         "label": "Mon/Fri morning"
       },
-      "status": "planned",
-      "createdAt": "2026-11-26T18:48:27.376Z"
+      "status": "needs_review",
+      "createdAt": "2026-11-26T18:48:27.376Z",
+      "reason": "Fact-check verdict: needs_human_review. Resolve the claim ledger before continuing."
     },
     {
       "id": "software-web-export-data",
@@ -1125,6 +1126,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-15T06:06:36.458Z"
+    },
+    {
+      "id": "news-read-release-note",
+      "title": "How to Read an AI Model Release Note",
+      "category": "ai-news",
+      "intent": "informational",
+      "notes": "Separate what shipped from what was announced, check the date and the model name, and find the limits section. Use a real, current release note as the worked example.",
+      "slot": {
+        "at": "2026-12-16T17:00:00Z",
+        "date": "2026-12-16",
+        "hour": 17,
+        "weight": 2,
+        "label": "Tue–Thu afternoon"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-16T04:05:58.104Z"
     }
   ]
 }
