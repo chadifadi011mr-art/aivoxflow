@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T04:05:58.104Z",
+  "generatedAt": "2026-12-16T19:16:06.331Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -884,8 +884,9 @@
         "weight": 1,
         "label": "Mon/Fri morning"
       },
-      "status": "planned",
-      "createdAt": "2026-11-28T17:21:17.039Z"
+      "status": "needs_review",
+      "createdAt": "2026-11-28T17:21:17.039Z",
+      "reason": "Fact-check verdict: needs_human_review. Resolve the claim ledger before continuing."
     },
     {
       "id": "comparison-chatbot-vs-search",
@@ -1142,6 +1143,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-16T04:05:58.104Z"
+    },
+    {
+      "id": "tutorial-research-workflow",
+      "title": "Build a Research Workflow with an AI Assistant",
+      "category": "tutorials",
+      "intent": "informational",
+      "notes": "Source collection, extraction, contradiction logging, and a final verification pass. Include a worked example with a neutral topic.",
+      "slot": {
+        "at": "2026-12-17T08:00:00Z",
+        "date": "2026-12-17",
+        "hour": 8,
+        "weight": 3,
+        "label": "Tue–Thu morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-16T19:16:06.331Z"
     }
   ]
 }
