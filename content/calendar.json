@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T19:16:06.331Z",
+  "generatedAt": "2026-12-17T15:36:27.503Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -901,7 +901,7 @@
         "weight": 1,
         "label": "Mon/Fri morning"
       },
-      "status": "planned",
+      "status": "failed",
       "createdAt": "2026-11-29T17:25:37.526Z"
     },
     {
@@ -1159,6 +1159,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-16T19:16:06.331Z"
+    },
+    {
+      "id": "software-web-export-data",
+      "title": "Exporting Your Data Before You Cancel a Subscription",
+      "category": "software-web",
+      "intent": "informational",
+      "notes": "What export formats actually preserve (structure vs text), and what is usually lost. Practical, checkable steps.",
+      "slot": {
+        "at": "2026-12-18T09:00:00Z",
+        "date": "2026-12-18",
+        "hour": 9,
+        "weight": 1,
+        "label": "Mon/Fri morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-17T15:36:27.503Z"
     }
   ]
 }
