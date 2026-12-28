@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T15:51:03.277Z",
+  "generatedAt": "2026-12-28T19:44:22.875Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -1045,7 +1045,7 @@
         "weight": 2,
         "label": "Tue–Thu afternoon"
       },
-      "status": "planned",
+      "status": "failed",
       "createdAt": "2026-12-09T23:52:56.430Z"
     },
     {
@@ -1303,6 +1303,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-27T15:51:03.277Z"
+    },
+    {
+      "id": "automation-never-automate",
+      "title": "Which Tasks Should Never Be Automated",
+      "category": "automation-agents",
+      "intent": "informational",
+      "notes": "Low-frequency, high-consequence, judgement-heavy, or relationship-critical work. Give a decision test, not opinions.",
+      "slot": {
+        "at": "2026-12-29T08:00:00Z",
+        "date": "2026-12-29",
+        "hour": 8,
+        "weight": 3,
+        "label": "Tue–Thu morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-28T19:44:22.875Z"
     }
   ]
 }
