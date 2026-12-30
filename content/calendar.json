@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T16:56:25.724Z",
+  "generatedAt": "2026-12-30T16:48:15.442Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -1077,7 +1077,7 @@
         "weight": 1,
         "label": "Mon/Fri morning"
       },
-      "status": "planned",
+      "status": "failed",
       "createdAt": "2026-12-12T02:08:18.328Z"
     },
     {
@@ -1335,6 +1335,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-29T16:56:25.724Z"
+    },
+    {
+      "id": "automation-fail-safely",
+      "title": "Designing an Automation That Fails Safely",
+      "category": "automation-agents",
+      "intent": "informational",
+      "notes": "Idempotency, retries with backoff, dead-letter handling, alerting, and a kill switch. Include a failure checklist.",
+      "slot": {
+        "at": "2026-12-31T08:00:00Z",
+        "date": "2026-12-31",
+        "hour": 8,
+        "weight": 3,
+        "label": "Tue–Thu morning"
+      },
+      "status": "planned",
+      "createdAt": "2026-12-30T16:48:15.442Z"
     }
   ]
 }
