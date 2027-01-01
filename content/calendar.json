@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T16:57:59.588Z",
+  "generatedAt": "2027-01-01T17:05:26.918Z",
   "items": [
     {
       "id": "software-web-vs-desktop",
@@ -1109,7 +1109,7 @@
         "weight": 3,
         "label": "Tue–Thu morning"
       },
-      "status": "planned",
+      "status": "failed",
       "createdAt": "2026-12-14T00:29:54.932Z"
     },
     {
@@ -1367,6 +1367,22 @@
       },
       "status": "planned",
       "createdAt": "2026-12-31T16:57:59.588Z"
+    },
+    {
+      "id": "automation-no-code-connect",
+      "title": "Connecting Two Tools Without Writing Code",
+      "category": "automation-agents",
+      "intent": "informational",
+      "notes": "Trigger/action mapping, field matching, rate limits, and when the no-code path becomes a maintenance trap.",
+      "slot": {
+        "at": "2027-01-04T09:00:00Z",
+        "date": "2027-01-04",
+        "hour": 9,
+        "weight": 1,
+        "label": "Mon/Fri morning"
+      },
+      "status": "planned",
+      "createdAt": "2027-01-01T17:05:26.918Z"
     }
   ]
 }
